@@ -23,8 +23,8 @@ function telefoneValido(telefone){
         return res.status(400).json({erro: "telefone inválido"})
     }
 
-    if(mensagem.length < 50){
-        return res.status(400).json({erro: "mensagem deve conter no minímo 50 caracteres"})
+    if(mensagem && mensagem.trim().length > 500){
+        return res.status(400).json({erro: "mensagem deve conter no máximo 500 caracteres"})
     }
 
 

@@ -7,10 +7,14 @@ let proximoId = 1
         id: proximoId ++,
         nome, email, telefone, 
         mensagem: mensagem || null
+        
     }
 
     cadastros.push(novoCadastro)
 
     res.status(201).json({mensagem: `cadastro enviado com sucesso`, cadastros:novoCadastro })}
 
-    module.exports = {criarCadastro}
+    const getCadastros = () => cadastros
+
+    module.exports = {criarCadastro,getCadastros }
+    
